@@ -6,4 +6,4 @@
 - GitHub：<https://github.com/xkf550523361>
 - 网站地址：<https://xkf550523361.github.io>
 
-网站内容直接从仓库根目录的 `index.html` 提供。
+要发布网站，请在仓库 **Settings → Pages** 中将部署来源设为 `Deploy from a branch`，选择 `main` 分支和根目录（`/`）。启用后，网站会发布到上方地址。
